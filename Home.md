@@ -3,7 +3,7 @@
 ## Overview
 
 
-## [Getting Started](Geting Started)
+## [Getting Started](Getting Started)
  
 ### Installation
 
