@@ -2,9 +2,8 @@
 
 ## Installation
 
-Commonform-cli is installed with NPM the a javascript package manaager
+Commonform-cli is installed with NPM the a javascript package manager
 
+ `npm --global install commonform-cli
 
-`npm --global install commonform-cli
-
-`commonform --help
+ `commonform --help
