@@ -5,12 +5,6 @@
 
 ## [Getting Started](Getting Started)
  
-### Installation
-
-`npm --global install commonform-cli
-
-`commonform --help
-
 ## Documentation
 
 ## Examples
